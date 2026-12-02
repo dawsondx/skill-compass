@@ -61,6 +61,8 @@ jobs:
         run: node _tools/build-search-index.mjs
       - name: 预渲染首屏卡片与全量 SEO 数据
         run: node _tools/prerender.mjs
+      - name: 生成 P1 静态页面矩阵（场景指南 / 分类 / 创作者 / 单品页 / 关于页）
+        run: node _tools/build-pages.mjs
       - name: 生成 SEO / GEO 静态资产（robots / sitemap / llms.txt / skills.json）
         run: node _tools/build-seo.mjs
       # 本周安装热度风向标：每天顺手抓一次 skills.sh 的公开安装量。

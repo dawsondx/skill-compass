@@ -829,6 +829,8 @@ kbd {
 .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 /* 标题跟着变砖橙，是「这张卡活了」的第一信号 */
 .card-title { transition: color .2s ease; }
+.card-title-link { color: inherit; text-decoration: none; }
+.card-title-link:hover { text-decoration: none; }
 .card:hover .card-title { color: var(--accent); }
 
 .thumb {
@@ -1544,6 +1546,39 @@ kbd {
 .ext-item:hover { border-color: var(--accent); background: var(--paper-2); transform: translateY(-1px); }
 .ext-item b { display: block; font-size: 13px; font-weight: 600; color: var(--ink); margin-bottom: 2px; }
 .ext-item i { display: block; font-style: normal; color: var(--ink-3); font-size: 11.5px; line-height: 1.55; }
+
+/* 静态全站目录导航（页脚上方，供爬虫 1 跳直达场景指南 / 分类 / 创作者 / 关于页） */
+.site-dir {
+  max-width: 1400px; margin: 12px auto 32px; padding: 0 28px;
+}
+.site-dir-box {
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 20px 22px; box-shadow: var(--shadow-1);
+}
+.site-dir-head {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px dashed var(--line);
+}
+.site-dir-head h3 {
+  margin: 0; font-family: var(--serif); font-size: 16px; color: var(--ink);
+}
+.site-dir-head a { font-size: 12.5px; color: var(--accent-ink); text-decoration: none; font-weight: 550; }
+.site-dir-head a:hover { text-decoration: underline; }
+.site-dir-rows { display: flex; flex-direction: column; gap: 10px; }
+.site-dir-row {
+  display: grid; grid-template-columns: 92px 1fr; gap: 8px 14px; align-items: baseline;
+  font-size: 12.5px; line-height: 1.75;
+}
+.site-dir-k { color: var(--ink-3); font-weight: 600; white-space: nowrap; }
+.site-dir-links { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.site-dir-links a { color: var(--ink-2); text-decoration: none; }
+.site-dir-links a:hover { color: var(--accent-ink); text-decoration: underline; }
+.site-dir-links a.sd-hot { color: var(--ink); font-weight: 600; }
+@media (max-width: 680px) {
+  .site-dir { padding: 0 16px; margin-bottom: 24px; }
+  .site-dir-box { padding: 16px; }
+  .site-dir-row { grid-template-columns: 1fr; gap: 4px; }
+}
 
 footer {
   border-top: 1px solid var(--line); background: var(--paper-2);

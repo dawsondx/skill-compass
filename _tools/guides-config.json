@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "guides": [
+    {
+      "slug": "ppt-slides",
+      "priority": true,
+      "shortTitle": "做 PPT / 演示文稿",
+      "title": "AI 做 PPT 开源 Skill 选型指南",
+      "h1": "AI Agent 做 PPT 开源 Skill 怎么选？原生 PPTX 与网页幻灯片横向对比",
+      "seoTitle": "AI 做 PPT 开源 Skill 推荐（2026）：Claude Code / Cursor 原生 PPTX 与网页幻灯片对比 · Skill 指北",
+      "seoDesc": "实测精选 8 个 Claude Code、Cursor、Codex 做 PPT 的开源 Agent Skills：涵盖可编辑原生 PPTX（PPT Master、Anthropic 官方 PPTX、Gorden PPT）与发布会级 HTML 网页幻灯片（Frontend Slides、归藏 PPT、HTML PPT Studio），附横向对比表与一键安装命令。",
+      "keywords": ["做 PPT Skill", "Claude Code 做 PPT", "原生可编辑 PPTX Skill", "HTML 网页幻灯片", "PPT Master", "Frontend Slides", "归藏 PPT"],
+      "query": "做PPT",
+      "relatedCats": ["slides"],
+      "tldr": "AI 做 PPT 分两条路线：甲方或团队要继续编辑的原生 .pptx 原件，首选 PPT Master（支持喂公司模板复用）或 Anthropic 官方 PPTX，国企大厂中文汇报选 Gorden PPT；线上分享、技术演示或发布会追求高视觉质感，首选 Frontend Slides、归藏 PPT 或 HTML PPT Studio。",
+      "decisions": [
+        { "need": "甲方/领导要原生可编辑 .pptx 原件", "pick": "PPT Master / Anthropic 官方 PPTX", "reason": "形状、图表、文字全部原生可编辑，支持复用企业 .potx/.pptx 模板并带视觉自检。" },
+        { "need": "线上分享、技术演讲、不想撞传统模板", "pick": "Frontend Slides / 归藏 PPT / HTML PPT Studio", "reason": "零依赖单文件 HTML 幻灯片，自带杂志风/瑞士网格与双屏演讲者排练台，动效远胜传统 PPT。" },
+        { "need": "国企/大厂中文正式汇报", "pick": "Gorden PPT", "reason": "21 套中文精修模板加「只换字不动版式」无损换字，自带出框与字号一致性校验。" },
+        { "need": "手上已有粗糙旧 PPT 想快速美化救场", "pick": "萝卜 PPT / 大师 PPT", "reason": "支持读取旧稿走「改 → 看 → 再改」视觉美化闭环，或在浏览器边讲边改再导出 PPTX/PDF。" }
+      ],
+      "items": [
+        { "id": "ppt-master", "role": "原生 PPTX 首选", "bestFor": "交付可编辑 .pptx 原件、套用公司模板" },
+        { "id": "anthropics-pptx", "role": "官方标准底座", "bestFor": "通用办公读写 .pptx/.potx、严格视觉 QA" },
+        { "id": "frontend-slides", "role": "HTML 网页 deck 首选", "bestFor": "先出 3 套视觉预览挑方向，再生成零依赖网页 PPT" },
+        { "id": "guizang-ppt", "role": "杂志/瑞士网格风格", "bestFor": "观点表达、发布会 deck、双屏演讲者模式" },
+        { "id": "html-ppt", "role": "发布会级动效 deck", "bestFor": "36 套主题 + 47 种 CSS/Canvas 动效与同步演讲台" },
+        { "id": "gorden-ppt", "role": "中文精修模板", "bestFor": "中文正式汇报无损换字（注意内置模板仅个人学习）" },
+        { "id": "dashi-ppt", "role": "浏览器直接编辑", "bestFor": "边讲边改，一键导出 HTML / PDF / PPTX" },
+        { "id": "luobo-ppt", "role": "旧稿美化救场", "bestFor": "拯救已有粗糙 PPT，自动迭代美化排版" }
+      ],
+      "faqs": [
+        {
+          "q": "Claude Code / Cursor 做 PPT 该选原生 PPTX 还是 HTML 网页幻灯片？",
+          "a": "取决于最终交付形态：如果收件人需要在 PowerPoint / WPS 里继续修改文字和图表，选 PPT Master 或 Anthropic 官方 PPTX；如果是自己投屏演讲、做技术分享或产品发布会，HTML 路线（Frontend Slides、归藏 PPT、HTML PPT Studio）视觉质感明显更好、排版不跑偏。"
+        },
+        {
+          "q": "这些做 PPT 的开源 Skill 支持哪些 AI 宿主工具？",
+          "a": "绝大多数遵循 Agent Skills 开放规范，通用支持 Claude Code、Cursor、Codex、Gemini CLI、OpenCode 等宿主。零门槛用法是直接复制「发给 AI 装」提示词发给你的 Agent，或终端执行 npx skills add 命令。"
+        },
+        {
+          "q": "能不能把公司现有的 PPT 模板喂给 AI 复用版式？",
+          "a": "可以。PPT Master 和 Anthropic 官方 PPTX 都支持读取 .potx/.pptx 模板抽取配色、母版和版式；Gorden PPT 则提供「只换字不动版式」的无损替换工作流。"
+        }
+      ]
+    },
+    {
+      "slug": "de-ai-writing",
+      "priority": true,
+      "shortTitle": "写作去 AI 味 / 降 AI 率",
+      "title": "写作去 AI 味与降 AI 率开源 Skill 选型指南",
+      "h1": "中文/英文写作去 AI 味、降 AI 率有哪些好用的开源 Skill？",
+      "seoTitle": "去 AI 味 / 降 AI 率开源 Skill 推荐（2026）：Humanizer-zh、Lieflat、活人感写作对比 · Skill 指北",
+      "seoDesc": "精选 8 个中文与英文去 AI 味、消除模板腔、提升活人感的开源 Agent Skills：对比中文去 AI 味（Humanizer-zh）、Lieflat 去 AI 味、活人感写作、Oil Tone、Humanizer、Stop Slop 与 Hallmark 网页去 AI 味，附场景选型与一键安装。",
+      "keywords": ["去 AI 味 Skill", "中文去 AI 味", "降 AI 率 Skill", "活人感写作", "Humanizer-zh", "Lieflat 去 AI 味", "Stop Slop"],
+      "query": "去AI味",
+      "relatedCats": ["writing", "design"],
+      "tldr": "中文长文去 AI 味与降 AI 率，首选「中文去 AI 味（Humanizer-zh）」做全量洗稿，怕改动过大选「Lieflat 去 AI 味」走最小改写+AI腔检测报告，想写得像真人聊天选「活人感写作」或「Oil Tone 中文文风」；英文写作选 Humanizer 或 Stop Slop；做网站/落地页视觉去 AI 味选 Hallmark。",
+      "decisions": [
+        { "need": "中文成稿全面去除模板腔、套话与机械总结", "pick": "中文去 AI 味 (Humanizer-zh)", "reason": "归藏移植优化的中文经典去味技能，专门识别并重写典型中文 AI 句式与总分总套话。" },
+        { "need": "论文/严谨稿件降 AI 率，怕改丢原意", "pick": "Lieflat 去 AI 味", "reason": "语料量化流派：先出 AI 腔检测报告，按最小改写原则去对举破折号与高危高频词。" },
+        { "need": "公众号/自媒体要「活人感」和个人文风", "pick": "活人感写作 / Oil Tone / 写作 DNA", "reason": "不仅删套话，还保留完整因果与个人语气；写作 DNA 支持先蒸馏你自己的历史文章再复刻文风。" },
+        { "need": "英文文章/推文/文档去 AI 味", "pick": "Humanizer / Stop Slop", "reason": "分别基于维基百科 AI 写作特征清单与严格英文编辑规则，专治英文排比堆砌和空洞过渡句。" }
+      ],
+      "items": [
+        { "id": "humanizer-zh", "role": "中文去味标杆", "bestFor": "中文公众号、长文、职场稿件全面消除 AI 痕迹" },
+        { "id": "larashero3-dotcom-lieflat-less-ai-tone", "role": "最小改写降 AI 率", "bestFor": "先跑量化检测再定点修改，不伤原意与逻辑" },
+        { "id": "human-writing", "role": "活人感写作", "bestFor": "自媒体、观点文，写出真人在说话的自然节奏" },
+        { "id": "oil-tone", "role": "说人话语法门禁", "bestFor": "砍口号与套话、保留具体概念和因果，成稿前硬校验" },
+        { "id": "writing-dna", "role": "个人文风蒸馏", "bestFor": "提取自己或团队的写作 DNA，长期统一文风" },
+        { "id": "blader-humanizer", "role": "英文去味经典", "bestFor": "英文文章、文档、外网帖子发前过一遍" },
+        { "id": "stop-slop", "role": "英文严苛编辑", "bestFor": "删除英文模板腔、排比堆砌与空洞总结段" },
+        { "id": "hallmark", "role": "网页视觉去 AI 味", "bestFor": "专治紫渐变、大圆角、居中堆叠的一眼假 AI 落地页" }
+      ],
+      "faqs": [
+        {
+          "q": "为什么 AI 写的中文文章总有一股「AI 味」？Skill 是怎么去掉的？",
+          "a": "大模型默认偏好「不仅…而且…」「值得注意的是」「总而言之」、密集破折号与三段式排比。去 AI 味 Skill 通过内置高频 AI 腔黑名单、句式节奏约束、信息密度检查和最小改写门禁，强制模型在交稿前做结构化自检与重写。"
+        },
+        {
+          "q": "中文去 AI 味该先装哪一个？可以叠加用吗？",
+          "a": "日常公众号和长文建议先装 Humanizer-zh 或 Oil Tone；如果还要长期保持自己独特的表达风格，可以先用「写作 DNA」提取个人文风，再在定稿阶段用「Lieflat 去 AI 味」做最后一道最小改写检查。"
+        },
+        {
+          "q": "除了文字，网页设计也有「AI 味」怎么办？",
+          "a": "可以用榜单里的 Hallmark 反 AI 味（专门审计和重构典型 AI 紫渐变/大圆角模板页），或搭配 UI 设计专题里的 Taste 审美与 Impeccable 设计词汇。"
+        }
+      ]
+    },
+    {
+      "slug": "architecture-diagram",
+      "priority": true,
+      "shortTitle": "画架构图与技术图",
+      "title": "AI 画系统架构图与技术图开源 Skill 选型指南",
+      "h1": "告别丑 Mermaid：AI 画系统架构图与技术图开源 Skill 选型对比",
+      "seoTitle": "AI 画架构图 / 技术图开源 Skill 推荐（2026）：无 Mermaid 味 SVG、draw.io、Excalidraw 对比 · Skill 指北",
+      "seoDesc": "对比 8 个口碑最高的 AI 画架构图、流程图与技术图开源 Agent Skills：Archify 交互架构图、Diagram Design 编辑风 SVG、Fireworks 技术图、draw.io 代码转图、Excalidraw 手绘风、Guage SVG 与 Anatomy 等轴测图解，附选型表与安装命令。",
+      "keywords": ["画架构图 Skill", "无 Mermaid 味图表", "draw.io Skill", "Excalidraw Skill", "Archify", "Diagram Design", "Fireworks 技术图"],
+      "query": "画架构图",
+      "relatedCats": ["diagram"],
+      "tldr": "要一句话或读代码直接出可点击交互的系统架构图选 Archify；要告别丑 Mermaid 味、给文章和汇报配出版级 SVG 图选 Diagram Design、Fireworks 技术图（带 UML 和 AI 品牌图标）或 Guage SVG（四道防溢出几何门禁）；后续要手工拖拽二次修改必选 draw.io 生成器或 Excalidraw 图表。",
+      "decisions": [
+        { "need": "给代码仓库或系统做可交互分层架构图", "pick": "Archify 架构图", "reason": "一句话或一段代码直接生成可点击缩放的交互式架构图，讲清分层与数据流比手画 Visio 快得多。" },
+        { "need": "技术博客/文档/汇报要出版级 SVG，彻底告别 Mermaid 味", "pick": "Diagram Design / Fireworks 技术图 / Guage SVG", "reason": "Diagram Design 内置 38 种编辑级版式；Fireworks 自带 AI/LLM 品牌图标；Guage SVG 强制校验包围盒防止文字溢出与箭头穿模。" },
+        { "need": "AI 画完初稿后，自己还要手工拖拽微调", "pick": "draw.io 生成器 / Excalidraw 图表", "reason": "输出原生 .drawio 或 Excalidraw 文件，支持从代码/Terraform/K8s/SQL 自动转图且保留完全可编辑性。" },
+        { "need": "深度科普文章要精密等轴测解剖主图", "pick": "Anatomy 解剖插画", "reason": "把抽象技术机制画成精密的物理仪器等轴测 SVG，视觉辨识度极高。" }
+      ],
+      "items": [
+        { "id": "tt-a1i-archify", "role": "交互式架构图", "bestFor": "一句话或读代码生成可点击交互的系统分层架构图" },
+        { "id": "diagram-design", "role": "编辑级无 Mermaid 味", "bestFor": "38 种杂志编辑风版式，输出自包含 HTML + SVG" },
+        { "id": "fireworks-graph", "role": "出版级技术配图", "bestFor": "7 种风格、支持 UML 与主流 AI/LLM 品牌图标" },
+        { "id": "drawio", "role": "代码转可编辑 draw.io", "bestFor": "代码/K8s/Terraform/SQL 转图，带最多 5 轮视觉自检" },
+        { "id": "excalidraw", "role": "手绘草稿风可编辑", "bestFor": "技术方案沟通、白板草图感，导出后继续拖拽改" },
+        { "id": "guage1029-guage-svg-gen", "role": "零穿模确定性 SVG", "bestFor": "先写 layout.json 契约再出 SVG，严防文字溢出和线穿模" },
+        { "id": "anatomy", "role": "精密等轴测图解", "bestFor": "深度科普、产品原理拆解的逐层堆叠等轴测主图" },
+        { "id": "arch-diagram", "role": "深色主题评审图", "bestFor": "深色技术架构图，直接嵌入方案文档或 PPT" }
+      ],
+      "faqs": [
+        {
+          "q": "为什么不直接用 Mermaid 画架构图，而要用专门的画图 Skill？",
+          "a": "Mermaid 虽然快，但默认样式单调、复杂架构容易连线打架、文字溢出且缺乏视觉层次。专门的 SVG / draw.io Skill 内置了布局契约、配色体系和视觉自检循环，能直接产出可直接发表的技术配图或可二次编辑的源文件。"
+        },
+        {
+          "q": "想直接扫描代码库自动生成系统架构图，推荐哪个？",
+          "a": "首选 draw.io 生成器（原生支持从源码、Terraform、K8s、SQL 生成可编辑 .drawio 图）或 Archify 架构图（输出可交互浏览的系统分层图）。"
+        },
+        {
+          "q": "生成的 SVG 图表经常文字出框或箭头穿模怎么破？",
+          "a": "优先选 Guage SVG 技术图（强制先写 layout.json 并跑几何包围盒硬门禁）或 draw.io 生成器（自带最多 5 轮视觉截图自检与自动修正）。"
+        }
+      ]
+    },
+    {
+      "slug": "save-token",
+      "priority": true,
+      "shortTitle": "省 Token / 降本提效",
+      "title": "Claude Code 与 AI Agent 省 Token 降本提效开源 Skill 指南",
+      "h1": "怎么帮 Claude Code / AI Agent 省 Token？降本与上下文瘦身开源 Skill 精选",
+      "seoTitle": "Claude Code 省 Token 开源 Skill 推荐（2026）：Caveman、Claude Mem、Agent Scripts 降本对比 · Skill 指北",
+      "seoDesc": "汇总 7 个实测能明显压低 API 消耗与上下文膨胀的开源 Agent Skills：Caveman 砍掉约 65% 输出 Token、Claude Mem 跨会话压缩记忆、Agent Scripts 给 Skill 减肥、Answer me with HTML 省 87% 生成开销，以及减少返工浪费的工程准则。",
+      "keywords": ["省 Token Skill", "Claude Code 省 Token", "Caveman 省 Token", "Claude Mem", "Agent 上下文瘦身", "降低 API 费用"],
+      "query": "省token",
+      "relatedCats": ["meta", "knowledge"],
+      "tldr": "想直接把回复输出 Token 砍掉约 65%，首选 Caveman 省 Token；长期大项目不想每次开新会话重复贴背景，装 Claude Mem 做跨会话压缩记忆；Skill 装太多导致系统提示词臃肿变贵，用 Agent Scripts 给 Skill 减肥；让 Agent 用页面讲复杂方案选 Answer me with HTML（比手写 HTML 省约 87% Token）；从源头避免写歪返工必装 Karpathy 编程准则与 Grill Me。",
+      "decisions": [
+        { "need": "直接压缩模型输出字数，长会话省钱", "pick": "Caveman 省 Token", "reason": "让 Agent 用极简电报体/原始人语输出，保留完整技术信息同时砍掉约 65% 输出 Token。" },
+        { "need": "跨会话记住项目背景，别每次重喂长上下文", "pick": "Claude Mem 持久记忆", "reason": "自动记录并压缩每次会话做了什么，新开会话无缝衔接，大幅减少重复读取文件与交代背景。" },
+        { "need": "Skill 装太多导致每轮上下文变慢变贵", "pick": "Agent Scripts", "reason": "主打给现有 Skill 减肥、清理冗余上下文，压低每轮静态 prompt 开销。" },
+        { "need": "少返工就是最大的省 Token", "pick": "Karpathy 编程准则 / Grill Me 拷问需求", "reason": "动手写代码前先连环提问澄清需求、约束模型少瞎猜不过度抽象，直接消灭大片无效重做。" }
+      ],
+      "items": [
+        { "id": "caveman", "role": "输出直砍 65%", "bestFor": "长会话、重度代码开发直接压低输出 Token 成本" },
+        { "id": "claude-mem", "role": "跨会话压缩记忆", "bestFor": "长期项目自动沉淀上下文，告别反复交代背景" },
+        { "id": "steipete-agent-scripts", "role": "Skill 上下文减肥", "bestFor": "装了很多 Skill 后开始变慢变贵，清理冗余指令" },
+        { "id": "qingyuna-answer-me-with-html", "role": "1/8 Token 出图解页", "bestFor": "只让模型写 Markdown，CLI 渲染 SVG/HTML 省 87% Token" },
+        { "id": "karpathy-md", "role": "行为准则防踩坑", "bestFor": "把 Karpathy 编程准则写进 CLAUDE.md，减少瞎猜与返工" },
+        { "id": "grill-me", "role": "动手前拷问需求", "bestFor": "先对齐边界再写代码，避免方向跑偏白烧额度" },
+        { "id": "codex-team-mode", "role": "子 Agent 分治上下文", "bestFor": "把大任务拆给独立子 Agent，防止主会话上下文爆炸" }
+      ],
+      "faqs": [
+        {
+          "q": "装太多 Skill 本身是不是也会多耗 Token？",
+          "a": "会的。每个已安装 Skill 的元信息和触发描述都会占一部分上下文，所以宝玉、袋鼠帝等高产作者都明确建议「按需安装，别整包全塞」。装多了之后可以用 Agent Scripts 给 Skill 瘦身。"
+        },
+        {
+          "q": "Caveman 省 Token 会不会降低代码质量？",
+          "a": "Caveman 压缩的是解释性废话、客套过渡和冗长叙述，不会删减代码本身。实测在长调试会话和日常指令问答中，能明显减少约 65% 的输出 Token 而不影响核心代码产出。"
+        },
+        {
+          "q": "除了省输出，还有哪些高性价比的省 Token 习惯？",
+          "a": "一是用 Grill Me + Karpathy 编程准则减少方向跑偏和返工；二是用 Claude Mem 或阶段化新开会话避免单会话滚雪球；三是像 Answer me with HTML 那样把样式和模板下沉给确定性脚本，让模型只输出高密度结构化正文。"
+        }
+      ]
+    },
+    {
+      "slug": "wechat-gzh",
+      "priority": true,
+      "shortTitle": "公众号写作与排版",
+      "title": "微信公众号写作、Markdown 排版与封面配图开源 Skill 指南",
+      "h1": "公众号写作、Markdown 一键排版与封面配图开源 Skill 全流程推荐",
+      "seoTitle": "公众号排版与写作开源 Skill 推荐（2026）：gzh-design、WeWrite、归藏社媒卡片对比 · Skill 指北",
+      "seoDesc": "精选 7 个微信公众号运营高频开源 Agent Skills：覆盖 Markdown 一键微信排版（gzh-design）、抓热点写稿到草稿箱全流程（WeWrite / AI 公众号工作流）、21:9 封面与正文插图（归藏社媒卡片、小黑怪诞配图）及竞品公众号转 Markdown。",
+      "keywords": ["公众号排版 Skill", "Markdown 转公众号", "WeWrite", "AI 写公众号工作流", "公众号封面 Skill", "公众号转 Markdown"],
+      "query": "写公众号",
+      "relatedCats": ["writing", "image"],
+      "tldr": "已有成稿只想省掉手工调样式，首选「公众号排版（gzh-design）」（Markdown 一键出可粘微信编辑器的 HTML + 双关卡校验）；想要从热点采集、写稿到推送微信草稿箱全流程自动化选 WeWrite 或 AI 公众号工作流；配封面与长文插图选归藏社媒卡片（21:9 封面+方图）和小黑怪诞配图；抓竞品公众号存档选公众号转 MD。",
+      "decisions": [
+        { "need": "Markdown 写完稿件，一键排成微信编辑器 HTML", "pick": "公众号排版 (gzh-design)", "reason": "内置 6 套主题 + 主题生成器 + 双关卡校验，粘贴进公众号后台不掉样式、不乱编号。" },
+        { "need": "日更公众号：热点 → 写稿 → 排版 → 进草稿箱一条龙", "pick": "WeWrite / AI 公众号工作流", "reason": "WeWrite 一句话跑完整条发布管道直推草稿箱；AI 公众号工作流强调分阶段确认，更可控。" },
+        { "need": "做 21:9 头图封面 + 1:1 次条封面 + 正文章节配图", "pick": "归藏社媒卡片 / 小黑怪诞配图 / DM 公众号封面", "reason": "归藏社媒卡片一次出全套标准尺寸 PNG；小黑怪诞配图专做风格统一的 16:9 白底手绘段落配图。" },
+        { "need": "抓取竞品或参考公众号文章转干净 Markdown", "pick": "公众号转 MD (wechat-article-to-markdown)", "reason": "自带反检测抓取与正文清洗，直接存成干净 Markdown 供知识库和写作参考。" }
+      ],
+      "items": [
+        { "id": "gzh-design", "role": "Markdown 一键排版", "bestFor": "6 套主题 + 双关卡校验，直接粘进微信编辑器不掉样式" },
+        { "id": "wewrite", "role": "日更全流程管道", "bestFor": "抓热点、写稿、排版到直推微信草稿箱一条龙" },
+        { "id": "ai-wechat", "role": "分阶段可控写作", "bestFor": "你是导演 AI 是编剧，从选题到成稿逐步把关" },
+        { "id": "social-card", "role": "全套社媒封面卡片", "bestFor": "21:9 公众号封面 + 1:1 方图 + 小红书轮播一次出 PNG" },
+        { "id": "xiaohei-illustration", "role": "长文段落手绘配图", "bestFor": "16:9 白底极简手绘 + 红橙蓝批注，风格辨识度极强" },
+        { "id": "dm-gzh-cover", "role": "公众号封面专用", "bestFor": "按文章情绪快速定制吸睛的公众号头图封面" },
+        { "id": "jackwener-wechat-article-to-markdown", "role": "竞品文章抓成 MD", "bestFor": "反检测抓取公众号文章并洗成干净 Markdown 存档" }
+      ],
+      "faqs": [
+        {
+          "q": "写公众号最实用的「三件套」Skill 怎么搭配？",
+          "a": "高口碑组合是：写稿定调（配去 AI 味专题里的 Humanizer-zh 或 Oil Tone）+ 视觉配图（归藏社媒卡片出封面、小黑怪诞配图出段落图）+ 排版入库（gzh-design 一键出微信 HTML，或 WeWrite 直推草稿箱）。"
+        },
+        {
+          "q": "Markdown 转公众号 HTML 经常粘贴进去样式丢失怎么办？",
+          "a": "微信编辑器会过滤外部 CSS，必须用内联样式。gzh-design 专门针对微信编辑器做了内联样式编译和双关卡校验，能直接复制粘贴保持字号、引用块、代码块和编号完整。"
+        },
+        {
+          "q": "可以把 AI 生成的文章直接自动群发吗？",
+          "a": "不建议全自动无审核发布。WeWrite 和 AI 公众号工作流都是把成稿推送到微信草稿箱或在关键节点暂停，由你做事实核验、去 AI 味润色后再手动点发布。"
+        }
+      ]
+    },
+    {
+      "slug": "xiaohongshu",
+      "priority": false,
+      "shortTitle": "小红书封面与运营",
+      "title": "小红书封面、图文卡片与运营开源 Skill 选型指南",
+      "h1": "小红书图文轮播、3:4 封面与选题调研有哪些好用的开源 Skill？",
+      "seoTitle": "小红书封面与图文开源 Skill 推荐（2026）：归藏社媒卡片、小红书视觉导演、Agent Reach 对比 · Skill 指北",
+      "seoDesc": "精选 7 个小红书创作者高频使用的开源 Agent Skills：涵盖图文轮播出图（归藏社媒卡片、小红书视觉导演、小红书排版工厂）、视频挑帧封面（Oil Cover）以及小红书热门选题调研（Agent Reach、Creator Buddy）。",
+      "keywords": ["小红书封面 Skill", "小红书图文卡片", "小红书运营 Skill", "归藏社媒卡片", "Agent Reach", "小红书排版"],
+      "query": "小红书封面",
+      "relatedCats": ["image", "writing", "intel"],
+      "tldr": "纯出高质感小红书图文轮播图，首选「归藏社媒卡片」（28 种版式 10 套主题单文件转 PNG）或「小红书视觉导演」（先定内容策略再出整套视觉方案）；想固定自己账号专属画风选「小红书排版工厂」；给视频挑帧做 3:4 竖版封面选 Oil Cover；抓小红书热门笔记做选题调研选 Agent Reach 或 Creator Buddy。",
+      "decisions": [
+        { "need": "快速出高颜值小红书图文轮播 PNG", "pick": "归藏社媒卡片 / 小红书视觉导演", "reason": "归藏社媒卡片胜在 28 种现成版式一键出图；小红书视觉导演会先做内容目标判断再策划整套画面。" },
+        { "need": "打造账号统一视觉 IP，每篇沿用固定模板", "pick": "小红书排版工厂", "reason": "先把一次性素材沉淀成账号专属排版 Skill，后续每篇直接复用同一角色、配色与版式。" },
+        { "need": "口播/实拍视频快速做小红书 3:4 封面", "pick": "Oil Cover 视频封面", "reason": "自动从视频画面里挑高光帧，同时输出小红书 3:4 竖版和 B 站 4:3 横版封面。" },
+        { "need": "零 API 费读取小红书热门内容与竞品选题", "pick": "Agent Reach / Creator Buddy", "reason": "无需购买昂贵第三方采集 API，直接让 Agent 读取小红书及多平台热帖做选题拆解。" }
+      ],
+      "items": [
+        { "id": "social-card", "role": "28 版式一键出图", "bestFor": "小红书图文轮播与多平台封面，HTML 直转高清 PNG" },
+        { "id": "ziguishian-xhs-visual-director-skill", "role": "视觉导演策划", "bestFor": "先定传播目的与风格，再输出整套小红书图文方案" },
+        { "id": "irenerachel-xiaohongshu-layout-factory-skill", "role": "账号专属模板厂", "bestFor": "沉淀统一角色与版式，批量保持账号主页一致性" },
+        { "id": "oil-cover", "role": "视频挑帧双尺寸", "bestFor": "同步输出小红书 3:4 竖版和 B 站 4:3 横版视频封面" },
+        { "id": "agent-reach", "role": "零 API 费读小红书", "bestFor": "给 Agent 装眼睛，跨平台读小红书/X/B站做舆情选题" },
+        { "id": "spacezephyr-creator-buddy", "role": "多平台选题总控", "bestFor": "按关键词分派捞小红书热门与赛道拆解素材" },
+        { "id": "mengke-wang-xiaohongshu-ai-workbench", "role": "小红书运营工作台", "bestFor": "配合小红书运营方法论落地执行选题与笔记" }
+      ],
+      "faqs": [
+        {
+          "q": "小红书 AI 全自动发布类 Skill 有封号风险吗？",
+          "a": "有。小红书官方已对 AI 托管养号/批量自动发布出台过治理公告，因此建议把开源 Skill 用在「选题调研、去 AI 味写稿、图文封面视觉制作」环节，发布动作尽量人工把关。"
+        },
+        {
+          "q": "不用 Canva 和美图秀秀，用 Agent Skill 出小红书图文效果靠谱吗？",
+          "a": "对于知识干货、清单卡片、观点大字报、教程步骤类笔记，归藏社媒卡片与小红书排版工厂通过 HTML+CSS 精准排版再渲染成高清 PNG，文字清晰度和网格对齐甚至优于手工拖拽。"
+        }
+      ]
+    },
+    {
+      "slug": "mind-distillation",
+      "priority": false,
+      "shortTitle": "思维蒸馏与拆书",
+      "title": "思维蒸馏、人物心智模型与拆书变 Skill 开源指南",
+      "h1": "把大佬思维、同事经验或整本书蒸馏成 Agent Skill：开源工具对比",
+      "seoTitle": "思维蒸馏与拆书开源 Skill 推荐（2026）：女娲、仓颉、同事 Skill、书变 Skill 对比 · Skill 指北",
+      "seoDesc": "精选 7 个高星思维蒸馏与深度学习开源 Agent Skills：女娲蒸馏人物心智模型、同事 Skill（Distilly）沉淀团队经验、仓颉把书和播客变成可执行技能、书变 Skill 与材料转学习页，附场景对比与安装方式。",
+      "keywords": ["思维蒸馏 Skill", "女娲 Skill", "仓颉 Skill", "同事 Skill", "书变 Skill", "拆书 Agent Skill"],
+      "query": "思维蒸馏",
+      "relatedCats": ["knowledge"],
+      "tldr": "想请某位行业高手或思想家「入驻」你的 Agent，首选花叔的「女娲 思维蒸馏」；想把团队资深同事的判断方法留下来复用，选「同事 Skill（Distilly）」；想把厚书、长视频或播客转化成可执行动作，选「书变 Skill」或袋鼠帝的「仓颉 内容蒸馏」；单纯啃论文/教材做可追溯笔记选「材料转学习页」。",
+      "decisions": [
+        { "need": "蒸馏某位大师/高手的思维模型与决策框架", "pick": "女娲 思维蒸馏 (nuwa-skill)", "reason": "系统提取目标人物的心智模型、决策启发式与表达 DNA，让 Agent 按其视角分析问题。" },
+        { "need": "把公司资深同事或自己的隐性经验沉淀下来", "pick": "同事 Skill (Distilly) / 隐性知识挖掘", "reason": "把团队里「那个人怎么判断问题」结构化固化为可复用 Skill，人走经验不散。" },
+        { "need": "看完厚书、长视频或播客后变成可执行工具", "pick": "书变 Skill / 仓颉 内容蒸馏", "reason": "不再止步于写读书摘要，而是把书和课程里的方法论直接编译成能随时调用的 Agent Skill。" },
+        { "need": "啃整本 PDF / 论文，要带原文页码溯源的交互学习页", "pick": "材料转学习页 (learn-from-materials)", "reason": "一次输出框架图、术语表、自测题与本地笔记，每条结论都标明原文页码防止幻觉。" }
+      ],
+      "items": [
+        { "id": "nuwa", "role": "人物思维蒸馏代表作", "bestFor": "提取任意高手的决策启发式、心智模型与表达 DNA" },
+        { "id": "virgiliojr94-book-to-skill", "role": "技术书 PDF 变 Skill", "bestFor": "把厚技术书直接转成可随时检索调用的实战 Skill" },
+        { "id": "colleague", "role": "团队同事经验沉淀", "bestFor": "蒸馏同事与专家的判断方法（现名 Distilly）" },
+        { "id": "cangjie", "role": "书/视频/播客蒸馏", "bestFor": "把长视频、播客与书籍蒸馏成一组可执行动作" },
+        { "id": "learn-materials", "role": "可追溯交互学习页", "bestFor": "PDF/论文/整本书生成带原文页码溯源的框架与自测题" },
+        { "id": "tacit-mining", "role": "隐性知识访谈挖掘", "bestFor": "通过结构化对话把你自己说不清的经验挖成规则" },
+        { "id": "human-distillation", "role": "人类蒸馏策展目录", "bestFor": "找「蒸馏某个人/某种思维」现成方案时的索引总览" }
+      ],
+      "faqs": [
+        {
+          "q": "「思维蒸馏 Skill」和普通角色扮演 Prompt 有什么区别？",
+          "a": "普通 Prompt 只是一句「请你扮演某某大师」，模型很快会退回通用套话；思维蒸馏 Skill 会先收集一手语料、提炼可检验的决策启发式（遇到 A 冲突时优先保 B）、反例边界和表达习惯，形成结构化知识文件供 Agent 稳定调用。"
+        },
+        {
+          "q": "用「书变 Skill」或「仓颉」蒸馏一整本书，PDF 乱码怎么办？",
+          "a": "建议先用文档转换专题里的微软 MarkItDown 把 PDF 洗成结构干净的 Markdown，再交给书变 Skill 或仓颉做蒸馏，效果和准确率会高很多。"
+        }
+      ]
+    },
+    {
+      "slug": "doc-to-markdown",
+      "priority": false,
+      "shortTitle": "PDF/文档转 Markdown",
+      "title": "PDF、Word、网页与公众号转 Markdown 开源 Skill 指南",
+      "h1": "PDF / Word / 网页 / 公众号一键转干净 Markdown：开源 Skill 对比",
+      "seoTitle": "PDF / 网页转 Markdown 开源 Skill 推荐（2026）：MarkItDown、URL 转 MD、公众号转 MD 对比 · Skill 指北",
+      "seoDesc": "喂给大模型前先洗干净材料：对比微软官方 MarkItDown、URL 转 Markdown、公众号转 MD、MD 与 HTML 互转、Any2PDF 与 Kami 排版 6 个高实用文档格式转换开源 Agent Skills。",
+      "keywords": ["PDF 转 Markdown Skill", "MarkItDown", "网页转 Markdown", "公众号转 MD", "文档格式转换 Skill"],
+      "query": "PDF转Markdown",
+      "relatedCats": ["knowledge", "writing"],
+      "tldr": "本地 PDF、Word、PPT、Excel、图片统一转干净 Markdown 喂给 AI，微软官方 MarkItDown 是事实标准；抓取任意公网网页去广告转 Markdown 选 URL 转 Markdown；专门抓微信公众号文章选公众号转 MD；需要 Markdown 与精美 HTML/PDF 反向导出排版选 MD 与 HTML 互转、Kami 排版或 Any2PDF。",
+      "decisions": [
+        { "need": "本地 PDF / Word / PPT / Excel / 图片转 Markdown", "pick": "MarkItDown (微软官方)", "reason": "19 万+ Star 的微软官方开源底座，保留标题层级与表格结构，比直接复制粘贴干净得多。" },
+        { "need": "抓任意网页文章去广告存档为 Markdown", "pick": "URL 转 Markdown (qiaomu-markdown-proxy)", "reason": "内置多路线代理与抽取器，一键去掉导航栏和弹窗广告，拿到纯净正文。" },
+        { "need": "批量抓微信公众号文章存档", "pick": "公众号转 MD", "reason": "针对微信生态做了反检测与图片/正文清洗，做知识库和竞品研究极省事。" },
+        { "need": "把写好的 Markdown 输出成出版级 HTML 或 PDF", "pick": "Kami 排版 / MD 与 HTML 互转 / Any2PDF", "reason": "解决纯 Markdown 发给别人看显得简陋的问题，一键出杂志级版式网页或正式 PDF。" }
+      ],
+      "items": [
+        { "id": "markitdown", "role": "微软官方万能转 MD", "bestFor": "PDF/Word/PPT/Excel/图片一键洗成干净 Markdown" },
+        { "id": "markdown-proxy", "role": "任意网页转 MD", "bestFor": "抓取网页去广告存档，自动走最优抽取代理" },
+        { "id": "jackwener-wechat-article-to-markdown", "role": "公众号文章转 MD", "bestFor": "反检测抓取公众号正文，整理素材与竞品库" },
+        { "id": "huashu-md-html", "role": "MD ↔ HTML 双向互转", "bestFor": "万物转 MD、MD 转精美 HTML、HTML 再转回 MD" },
+        { "id": "tw93-kami", "role": "Markdown 出版级排版", "bestFor": "给 Markdown 配好字号、行距、留白与图表定式" },
+        { "id": "lovstudio-any2pdf", "role": "文档一键转 PDF", "bestFor": "把 Markdown/HTML 等材料输出成版式规整的 PDF" }
+      ],
+      "faqs": [
+        {
+          "q": "为什么喂给 AI 前建议先把 PDF/Word 转成 Markdown？",
+          "a": "原始 PDF 往往混入双栏错序、页眉页脚和碎裂表格，直接丢给模型既费 Token 又容易漏数字。先用 MarkItDown 洗成标题和表格清晰的 Markdown，能显著提高总结、问答和数据分析的准确度。"
+        },
+        {
+          "q": "MarkItDown 支持扫描版图片 PDF 吗？",
+          "a": "MarkItDown 支持常见文档和带 OCR/多模态辅助的图片解析，但在纯中文复杂版面扫描件上，也可结合本地 OCR 工具一起做前处理。"
+        }
+      ]
+    },
+    {
+      "slug": "promo-video",
+      "priority": false,
+      "shortTitle": "产品宣传片与动画",
+      "title": "AI 做产品宣传片、白板手绘动画与代码出片开源 Skill 指南",
+      "h1": "用 AI Agent 做产品宣传片与白板讲解动画：开源 Skill 选型对比",
+      "seoTitle": "AI 产品宣传片与白板动画开源 Skill 推荐（2026）：HyperFrames、花叔 Motion、AI 宣传片工厂、SRT 白板对比 · Skill 指北",
+      "seoDesc": "对比 8 个热门开源 AI 视频与动效 Agent Skills：HeyGen HyperFrames、花叔 Motion、鱼皮 AI 宣传片工厂、ShotCraft、Remotion Skills 及 SRT 白板动画/手绘动效，帮你按产品发布或口播科普快速选型。",
+      "keywords": ["AI 宣传片 Skill", "白板手绘动画 Skill", "HyperFrames", "花叔 Motion", "AI 宣传片工厂", "Remotion Skills"],
+      "query": "宣传片",
+      "relatedCats": ["video"],
+      "tldr": "给开源项目或 SaaS 做产品发布宣传片：想丢个网址自动截 4K 页面配旁白选「AI 宣传片工厂」，想自动作曲且能指着画面局部修改选「花叔 Motion」，想零积分反复改 HTML 动画渲染 MP4 选 HeyGen 的 HyperFrames 或 Remotion Skills；做口播/科普讲解画面首选「SRT 白板动画」或「白板手绘动效」。",
+      "decisions": [
+        { "need": "给产品/开源项目快速出 4K 发布宣传片", "pick": "AI 宣传片工厂 / 花叔 Motion / ShotCraft", "reason": "鱼皮的 AI 宣传片工厂能自己调研截 4K 页卡点剪辑；花叔 Motion 支持自己作曲并指着单帧微调。" },
+        { "need": "用代码可控渲染 MP4，反复改零积分成本", "pick": "HyperFrames / Remotion Skills", "reason": "HeyGen 开源的 HyperFrames 让 Agent 写 HTML 动画逐帧渲染 MP4；Remotion 用 React 组件化出片。" },
+        { "need": "口播视频或科普视频配白板手绘画面", "pick": "SRT 白板动画 / 白板手绘动效", "reason": "把 SRT 字幕变成流式笔迹手绘动画，或马克笔线稿+配音对时卡点出 MP4。" },
+        { "need": "要做能在浏览器直接播的轻量产品动效", "pick": "JIT Motion / 艺术动画 Art Motion", "reason": "单文件 GSAP 动效或 35 种艺术风格解说动画，直接嵌进官网或发布会页面。" }
+      ],
+      "items": [
+        { "id": "heygen-com-hyperframes", "role": "HTML 转 MP4 引擎", "bestFor": "HeyGen 开源，代码写动画逐帧渲染 MP4，修改零积分" },
+        { "id": "huashu-motion", "role": "可局部改商业宣传片", "bestFor": "自动作曲、指着画面说改哪里，适合项目上线发布" },
+        { "id": "ai-promo-video", "role": "网址直出 4K 宣传片", "bestFor": "自动调研、截 4K 页面、按节拍卡点剪辑配 AI 旁白" },
+        { "id": "vincentwei1021-video-shotcraft", "role": "电影感分镜宣传片", "bestFor": "无实拍素材时用专业镜头语言与分镜做产品片" },
+        { "id": "remotion-dev-skills", "role": "React 代码写视频", "bestFor": "需要参数化、批量复用模板的程序化视频工程" },
+        { "id": "srt-whiteboard", "role": "SRT 字幕转白板动画", "bestFor": "口播视频自动生成暖纸底流式书写手绘画面" },
+        { "id": "handdrawn-motion", "role": "配音对时手绘动效", "bestFor": "马克笔线稿、贴胶带截图+卡点配乐逐帧出 MP4" },
+        { "id": "huashu-art-motion", "role": "35 种艺术解说动画", "bestFor": "科普片头、风格化短片，用代码让静态内容动起来" }
+      ],
+      "faqs": [
+        {
+          "q": "代码出片（HyperFrames / Remotion / 花叔 Motion）和文生视频模型（Sora / 可灵）有什么区别？",
+          "a": "文生视频适合真实感空镜和创意画面，但文字、UI 界面和精准节奏容易变形；代码出片 Skill 用 HTML/CSS/SVG/React 逐帧渲染，文字 100% 清晰、界面截图原汁原味、改动某一句文案或帧只需几秒重渲染且零抽卡成本，特别适合产品发布片和科普讲解。"
+        },
+        {
+          "q": "做视频没有配音怎么办？",
+          "a": "可以在本站「视频与动效」分类搭配 VoiceStudio 配音（全本地开源配音棚，支持音色克隆与 600+ 语言旁白，不上传云端）。"
+        }
+      ]
+    },
+    {
+      "slug": "ui-design",
+      "priority": false,
+      "shortTitle": "UI 设计与反模板网页",
+      "title": "UI 界面设计、设计系统与反 AI 模板味落地页开源 Skill 指南",
+      "h1": "让 AI 写的网页和 App 不再一眼像模板：UI 设计开源 Skill 选型对比",
+      "seoTitle": "AI UI 设计与反模板网页开源 Skill 推荐（2026）：UI/UX Pro Max、DESIGN.md、Taste、Hallmark 对比 · Skill 指北",
+      "seoDesc": "精选 8 个高星前端与 UI 设计开源 Agent Skills：UI/UX Pro Max 跨平台设计智能、DESIGN.md 品牌规范库、Taste 审美自检、Impeccable 设计词汇、Hallmark 网页去 AI 味、Open Design 与花叔 Design 全案视觉。",
+      "keywords": ["UI 设计 Skill", "反模板落地页", "UI/UX Pro Max", "DESIGN.md", "Hallmark 反 AI 味", "前端设计 Skill"],
+      "query": "UI设计",
+      "relatedCats": ["design"],
+      "tldr": "从零做网页/App/小程序要配色和组件规范现成，首选 UI/UX Pro Max；想直接照着知名大厂产品的视觉语言做页面，挑一份 DESIGN.md 品牌库丢进项目；专治紫渐变、大圆角一眼假 AI 官网选 Hallmark；对审美有要求但说不清哪里不对，用 Taste 审美（浏览器自检）+ Impeccable 设计词汇 + 界面手感清单收尾打磨。",
+      "decisions": [
+        { "need": "从零做网页 / App / 小程序，要完整设计系统", "pick": "UI/UX Pro Max / 花叔 Design", "reason": "内置跨平台配色、字阶、间距与组件规范；花叔 Design 还能先从 84 种风格库出候选并跑五维评审。" },
+        { "need": "照着成熟知名产品的品牌视觉语言做页面", "pick": "DESIGN.md 品牌库", "reason": "上百个知名官网拆解出的纯文本 DESIGN.md，放进仓库根目录就能让 Agent 稳定遵循同一视觉体系。" },
+        { "need": "消除一眼假的 AI 紫渐变/大圆角模板感", "pick": "Hallmark 反 AI 味 / Taste 审美", "reason": "Hallmark 专门拦截常见 AI 落地页套路；Taste 会先定艺术方向并用浏览器截图自检。" },
+        { "need": "项目已经能跑，但交互细节看着糙", "pick": "Impeccable 设计词汇 / 界面手感清单", "reason": "提供可执行的交互微调清单（层级、过渡、空态、加载态）和设计自审词库。" }
+      ],
+      "items": [
+        { "id": "ui-ux-pro-max", "role": "跨平台设计智能", "bestFor": "网页/App/小程序配色、间距与组件规范开箱即用" },
+        { "id": "awesome-design-md", "role": "大厂 DESIGN.md 库", "bestFor": "上百个知名产品视觉规范，丢进项目即统一风格" },
+        { "id": "nexu-io-open-design", "role": "本地 AI 设计台", "bestFor": "开源本地优先设计工作台，一句话出界面稿与迭代" },
+        { "id": "taste", "role": "定方向 + 浏览器自检", "bestFor": "对好看有要求但说不清要什么，先定艺术方向再自检" },
+        { "id": "impeccable", "role": "可执行设计评审词库", "bestFor": "让 Agent 自我审计界面、精确微调视觉克制与张力" },
+        { "id": "hallmark", "role": "专治 AI 模板味官网", "bestFor": "对外落地页与产品官网上线前的视觉反模板门禁" },
+        { "id": "huashu-design", "role": "84 风格全案视觉", "bestFor": "网页、原型、PPTX 与动画全案设计 + 五维评审" },
+        { "id": "interfaces-feel-better", "role": "交互手感收尾清单", "bestFor": "补齐空态、加载态、过渡和细节对齐，让界面更顺手" }
+      ],
+      "faqs": [
+        {
+          "q": "用 AI 写前端页面，怎么避免做出千篇一律的紫色渐变模板页？",
+          "a": "核心是「先定视觉规范，再写代码，最后截图自检」。实战中可以先选一份 DESIGN.md 品牌库或 UI/UX Pro Max 定好色板和字阶，再用 Hallmark 或 Taste 审美在交付前做反模板视觉审计。"
+        },
+        {
+          "q": "没有设计师、只有几张参考截图，想快速出可运行页面用哪个？",
+          "a": "可以在本站「设计与前端」分类里配合 Draw UI 出设计稿（截图或一句话出设计稿并还原成页面/小程序）或网站克隆模板。"
+        }
+      ]
+    }
+  ]
+}

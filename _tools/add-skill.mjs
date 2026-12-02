@@ -654,6 +654,9 @@ async function cmdCommit(fileArg, flags) {
     console.log('\n📄 预渲染首屏卡片与全量 JSON-LD…');
     runNodeScript('_tools/prerender.mjs');
 
+    console.log('\n📚 生成 P1 静态页面矩阵（场景指南 / 分类 / 创作者 / 详情页）…');
+    runNodeScript('_tools/build-pages.mjs');
+
     console.log('\n🌐 同步 SEO / GEO 静态资产（sitemap / llms.txt / skills.json）…');
     runNodeScript('_tools/build-seo.mjs');
 

@@ -1631,6 +1631,11 @@
       toggleFav(favBtn.dataset.fav);
       return;
     }
+    var titleLink = e.target.closest('.card-title-link');
+    if (titleLink) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      e.preventDefault();
+    }
     var card = e.target.closest('.card, .rank-row');
     if (card) openDrawer(SKILLS.filter(function (s) { return s.id === card.dataset.id; })[0]);
   });

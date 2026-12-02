@@ -736,7 +736,7 @@
     return '<div class="card" tabindex="0" role="button" data-id="' + s.id + '" aria-label="' + s.name + '，查看详情">' +
       thumb +
       '<div class="card-body">' +
-      '<h3 class="card-title">' + titleHTML + '</h3>' +
+      '<h3 class="card-title"><a class="card-title-link" href="/skill/' + encodeURIComponent(s.id) + '/">' + titleHTML + '</a></h3>' +
       '<div class="card-repo">' +
       (s.author ? '<span class="by" style="color:' + s.author.color + '">' + s.author.name + '</span>' : '') +
       s.repo + (s.skill ? ' / ' + s.skill : '') + '</div>' +

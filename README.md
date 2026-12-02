@@ -24,17 +24,19 @@
 
 ---
 
-## 五大高频场景速查（精选直达）
+## 高频场景选型指南（精选直达）
 
-面向 **Claude Code、Cursor、Codex、Gemini CLI** 等 AI Agent 最常被问到的 5 类高频需求，先看结论直接挑：
+面向 **Claude Code、Cursor、Codex、Gemini CLI** 等 AI Agent 最常被问到的高频需求，每篇专题页均提供首屏 TL;DR 结论、标准横向对比表与一键安装命令（[查看全部 10 篇选型指南 →](https://skills.dawsondx.top/guides/)）：
 
-| 高频场景 | 一句话选型建议 | 精选开源 Skill（点名称直达效果演示与安装命令） | 站内完整检索 |
+| 高频场景 | 一句话选型建议 | 精选开源 Skill（点名称直达独立详情页与安装命令） | 深度横向对比页 |
 |---|---|---|---|
-| **做 PPT / 演示文稿** | 要交甲方可编辑 `.pptx` 选原生路线；线上分享/发布会选 HTML 网页幻灯片 | [PPT Master](https://skills.dawsondx.top/?open=ppt-master) · [Anthropic 官方 PPTX](https://skills.dawsondx.top/?open=anthropics-pptx) · [Frontend Slides](https://skills.dawsondx.top/?open=frontend-slides) · [归藏 PPT](https://skills.dawsondx.top/?open=guizang-ppt) · [HTML PPT Studio](https://skills.dawsondx.top/?open=html-ppt) · [Gorden PPT](https://skills.dawsondx.top/?open=gorden-ppt) | [做 PPT 全部方案 →](https://skills.dawsondx.top/?q=%E5%81%9APPT) |
-| **去 AI 味 / 降 AI 率** | 中文长文去模板腔看 Humanizer-zh / Lieflat / 活人感写作；英文看 Humanizer / Stop Slop；网页视觉去 AI 味看 Hallmark | [中文去 AI 味](https://skills.dawsondx.top/?open=humanizer-zh) · [Lieflat 去 AI 味](https://skills.dawsondx.top/?open=larashero3-dotcom-lieflat-less-ai-tone) · [活人感写作](https://skills.dawsondx.top/?open=human-writing) · [Oil Tone](https://skills.dawsondx.top/?open=oil-tone) · [Humanizer](https://skills.dawsondx.top/?open=blader-humanizer) · [Hallmark](https://skills.dawsondx.top/?open=hallmark) | [去 AI 味全部方案 →](https://skills.dawsondx.top/?q=%E5%8E%BBAI%E5%91%B3) |
-| **画架构图与技术图** | 要交互式架构图用 Archify；告别丑 Mermaid 味出 SVG 用 Diagram Design / Guage；要手工二改用 draw.io / Excalidraw | [Archify 架构图](https://skills.dawsondx.top/?open=tt-a1i-archify) · [Diagram Design](https://skills.dawsondx.top/?open=diagram-design) · [Fireworks 技术图](https://skills.dawsondx.top/?open=fireworks-graph) · [draw.io 生成器](https://skills.dawsondx.top/?open=drawio) · [Excalidraw 图表](https://skills.dawsondx.top/?open=excalidraw) · [Guage SVG](https://skills.dawsondx.top/?open=guage1029-guage-svg-gen) | [画架构图全部方案 →](https://skills.dawsondx.top/?q=%E7%94%BB%E6%9E%B6%E6%9E%84%E5%9B%BE) |
-| **省 Token / 降本提效** | 长会话压输出约 65% 选 Caveman；跨会话记忆省背景重复选 Claude Mem；给 Skill 减肥选 Agent Scripts | [Caveman 省 Token](https://skills.dawsondx.top/?open=caveman) · [Claude Mem 持久记忆](https://skills.dawsondx.top/?open=claude-mem) · [Agent Scripts](https://skills.dawsondx.top/?open=steipete-agent-scripts) · [Answer me with HTML](https://skills.dawsondx.top/?open=qingyuna-answer-me-with-html) · [Karpathy 编程准则](https://skills.dawsondx.top/?open=karpathy-md) | [省 Token 全部方案 →](https://skills.dawsondx.top/?q=%E7%9C%81token) |
-| **公众号写作与排版** | 已有 Markdown 一键出微信排版选 gzh-design；抓热点到进草稿箱全流程选 WeWrite；配图封面选归藏社媒卡片 / 小黑配图 | [公众号排版](https://skills.dawsondx.top/?open=gzh-design) · [WeWrite 全流程](https://skills.dawsondx.top/?open=wewrite) · [AI 公众号工作流](https://skills.dawsondx.top/?open=ai-wechat) · [归藏社媒卡片](https://skills.dawsondx.top/?open=social-card) · [小黑怪诞配图](https://skills.dawsondx.top/?open=xiaohei-illustration) | [写公众号全部方案 →](https://skills.dawsondx.top/?q=%E5%86%99%E5%85%AC%E4%BC%97%E5%8F%B7) |
+| **做 PPT / 演示文稿** | 要交甲方可编辑 `.pptx` 选原生路线；线上分享/发布会选 HTML 网页幻灯片 | [PPT Master](https://skills.dawsondx.top/skill/ppt-master/) · [Anthropic 官方 PPTX](https://skills.dawsondx.top/skill/anthropics-pptx/) · [Frontend Slides](https://skills.dawsondx.top/skill/frontend-slides/) · [归藏 PPT](https://skills.dawsondx.top/skill/guizang-ppt/) · [HTML PPT Studio](https://skills.dawsondx.top/skill/html-ppt/) · [Gorden PPT](https://skills.dawsondx.top/skill/gorden-ppt/) | [做 PPT 选型指南 →](https://skills.dawsondx.top/guides/ppt-slides/) |
+| **去 AI 味 / 降 AI 率** | 中文长文去模板腔看 Humanizer-zh / Lieflat / 活人感写作；英文看 Humanizer / Stop Slop；网页视觉去 AI 味看 Hallmark | [中文去 AI 味](https://skills.dawsondx.top/skill/humanizer-zh/) · [Lieflat 去 AI 味](https://skills.dawsondx.top/skill/larashero3-dotcom-lieflat-less-ai-tone/) · [活人感写作](https://skills.dawsondx.top/skill/human-writing/) · [Oil Tone](https://skills.dawsondx.top/skill/oil-tone/) · [Humanizer](https://skills.dawsondx.top/skill/blader-humanizer/) · [Hallmark](https://skills.dawsondx.top/skill/hallmark/) | [去 AI 味选型指南 →](https://skills.dawsondx.top/guides/de-ai-writing/) |
+| **画架构图与技术图** | 要交互式架构图用 Archify；告别丑 Mermaid 味出 SVG 用 Diagram Design / Guage；要手工二改用 draw.io / Excalidraw | [Archify 架构图](https://skills.dawsondx.top/skill/tt-a1i-archify/) · [Diagram Design](https://skills.dawsondx.top/skill/diagram-design/) · [Fireworks 技术图](https://skills.dawsondx.top/skill/fireworks-graph/) · [draw.io 生成器](https://skills.dawsondx.top/skill/drawio/) · [Excalidraw 图表](https://skills.dawsondx.top/skill/excalidraw/) · [Guage SVG](https://skills.dawsondx.top/skill/guage1029-guage-svg-gen/) | [画架构图选型指南 →](https://skills.dawsondx.top/guides/architecture-diagram/) |
+| **省 Token / 降本提效** | 长会话压输出约 65% 选 Caveman；跨会话记忆省背景重复选 Claude Mem；给 Skill 减肥选 Agent Scripts | [Caveman 省 Token](https://skills.dawsondx.top/skill/caveman/) · [Claude Mem 持久记忆](https://skills.dawsondx.top/skill/claude-mem/) · [Agent Scripts](https://skills.dawsondx.top/skill/steipete-agent-scripts/) · [Answer me with HTML](https://skills.dawsondx.top/skill/qingyuna-answer-me-with-html/) · [Karpathy 编程准则](https://skills.dawsondx.top/skill/karpathy-md/) | [省 Token 选型指南 →](https://skills.dawsondx.top/guides/save-token/) |
+| **公众号写作与排版** | 已有 Markdown 一键出微信排版选 gzh-design；抓热点到进草稿箱全流程选 WeWrite；配图封面选归藏社媒卡片 / 小黑配图 | [公众号排版](https://skills.dawsondx.top/skill/gzh-design/) · [WeWrite 全流程](https://skills.dawsondx.top/skill/wewrite/) · [AI 公众号工作流](https://skills.dawsondx.top/skill/ai-wechat/) · [归藏社媒卡片](https://skills.dawsondx.top/skill/social-card/) · [小黑怪诞配图](https://skills.dawsondx.top/skill/xiaohei-illustration/) | [公众号选型指南 →](https://skills.dawsondx.top/guides/wechat-gzh/) |
+
+> 更多专题对比：[小红书封面与运营](https://skills.dawsondx.top/guides/xiaohongshu/) · [思维蒸馏与拆书](https://skills.dawsondx.top/guides/mind-distillation/) · [PDF/文档转 Markdown](https://skills.dawsondx.top/guides/doc-to-markdown/) · [产品宣传片与动画](https://skills.dawsondx.top/guides/promo-video/) · [UI 设计与反模板网页](https://skills.dawsondx.top/guides/ui-design/)
 
 ### AI / Agent 机器可读入口
 
@@ -193,9 +195,10 @@ node _tools/prerender.mjs
 | `node _tools/add-skill.mjs commit <json>` | 一键收录新 Skill（写入数据 / 补图与 SKILL.md / 语义搜索 / 预渲染 / 验收） |
 | `node _tools/build-search-index.mjs` | 重建离线语义搜索索引（可选 `--llm` 为新增条目增量扩充意图） |
 | `node _tools/eval-search.mjs --strict` | 跑 34 条黄金查询集的搜索质量 A/B 评测 |
-| `node _tools/prerender.mjs` | 重生成首屏卡片 / JSON-LD / noscript（改模板后必跑） |
+| `node _tools/prerender.mjs` | 重生成首屏卡片 / JSON-LD / noscript / 静态目录导航（改模板后必跑） |
 | `node _tools/prerender.mjs --check` | 只校验不写盘，CI 可用 |
-| `node _tools/build-seo.mjs` | 生成 `robots.txt`、`sitemap.xml`、`llms.txt`、`llms-full.txt`、`api/skills.json` |
+| `node _tools/build-pages.mjs` | 生成 P1 静态页面矩阵（10 场景指南 / 11 分类 / 17 创作者 / 323 详情页 / 关于页，内置死链与 Schema 体检） |
+| `node _tools/build-seo.mjs` | 生成 `robots.txt`、`sitemap.xml`（全站 364 URL）、`llms.txt`、`llms-full.txt`、`api/skills.json` |
 | `node _tools/ping-indexnow.mjs` | 向 IndexNow（Bing / AI 搜索）推送最新 URL（支持 `--dry` 预览） |
 | `node _tools/fetch-upstream.mjs --write` | 刷新仓库最近提交 / 版本 / Star |
 | `node _tools/fetch-demo-images.mjs` | 补抓演示图（`--limit 10` 先试跑） |

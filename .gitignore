@@ -11,4 +11,11 @@ share-qr.svg
 # 服务端运行期缓存，由 server.mjs 自己生成
 site/server/cache.json
 
+# P1 程序化静态子页（由 _tools/build-pages.mjs 在构建期与 CI 1 秒自动生成，不污染 Git 历史）
+site/guides/
+site/category/
+site/author/
+site/skill/
+site/about/
+
 node_modules/
